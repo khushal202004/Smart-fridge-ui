@@ -54,6 +54,14 @@ smart-fridge-ui/
 ├── package.json
 └── README.md
 ```
+## 🚀 Live Demo
+
+**Frontend:** https://smart-fridge-ui-varf.vercel.app
+
+> **Note**
+>
+> The live deployment showcases the React frontend.
+> Real-time sensor data requires the local PHP + MySQL backend.
 
 ## ⚙️ Installation
 
