@@ -10,6 +10,8 @@
 
 🌐 **Frontend:** https://smart-fridge-ui-varf.vercel.app
 
+📂 **GitHub Repository:** https://github.com/Harsh-128/Smart-fridge-ui
+
 > **Note:** The frontend is deployed on Vercel. The live demo does not include the local PHP + MySQL backend, so real-time sensor data requires the backend to be running locally.
 
 A modern IoT-based Smart Fridge Dashboard built using React.js to monitor refrigerator conditions in real time.
