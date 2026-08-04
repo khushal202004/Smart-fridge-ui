@@ -1,5 +1,17 @@
 # 🧊 Smart Fridge UI
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+
+## 🚀 Live Demo
+
+🌐 **Frontend:** https://smart-fridge-ui-varf.vercel.app
+
+> **Note:** The frontend is deployed on Vercel. The live demo does not include the local PHP + MySQL backend, so real-time sensor data requires the backend to be running locally.
+
 A modern IoT-based Smart Fridge Dashboard built using React.js to monitor refrigerator conditions in real time.
 
 ## 🚀 Features
