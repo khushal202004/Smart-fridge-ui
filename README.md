@@ -102,8 +102,8 @@ npm start
 
 🎓 B.Tech Information Technology Student, VIT Vellore
 
-📧 Email: your-email@example.com
+📧 Email: harshee2000@gmail.com
 
 🔗 GitHub: https://github.com/Harsh-128
 
-💼 LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
+💼 LinkedIn: https://www.linkedin.com/in/harsh-sharma-3267r65/
