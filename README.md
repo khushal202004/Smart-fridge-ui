@@ -100,6 +100,10 @@ npm start
 
 **Harsh Sharma**
 
-B.Tech Information Technology Student
+🎓 B.Tech Information Technology Student, VIT Vellore
 
-VIT Vellore
+📧 Email: your-email@example.com
+
+🔗 GitHub: https://github.com/Harsh-128
+
+💼 LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
