@@ -16,7 +16,7 @@ function Dashboard() {
   const [audio, setAudio] = useState(null);
   const [canPlaySound, setCanPlaySound] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [alertActive, setAlertActive] = useState(false);
+  const [, setAlertActive] = useState(false);
 
   // 🆕 INVENTORY STATES
   const [items, setItems] = useState([]);
