@@ -11,6 +11,24 @@ A modern IoT-based Smart Fridge Dashboard built using React.js to monitor refrig
 - 📊 Interactive Dashboard with Charts
 - 📱 Responsive User Interface
 
+## 📸 Screenshots
+
+### Dashboard
+
+![Dashboard](assets/dashboard.png)
+
+---
+
+### Charts
+
+![Charts](assets/charts.png)
+
+---
+
+### Inventory
+
+![Inventory](assets/inventory.png)
+
 ## 🛠️ Tech Stack
 
 - React.js
